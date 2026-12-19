@@ -87,7 +87,7 @@ python -m src.train --config configs/config.yaml --epochs 100 --weights yolo11s.
 python -m src.evaluate --config configs/config.yaml --weights runs/mask_yolo11s/weights/best.pt
 ```
 
-## 7. Dataset gốc & Kết quả huấn luyện (Google Drive)
+## 7. Dataset gốc, dataset sau processing & Kết quả huấn luyện (Google Drive)
 
 Nếu muốn xem kết quả huấn luyện/đánh giá, tải dataset gốc (`MaskFaceDataset`) hoặc dữ liệu đã qua xử lý, bạn có thể truy cập đường dẫn Google Drive dưới đây:
 
