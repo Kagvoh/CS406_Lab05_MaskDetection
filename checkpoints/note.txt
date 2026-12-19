@@ -1,0 +1,2 @@
+Đặt best.pt hoặc last.pt từ mask_detection_results.zip - để ở google drive
+để chạy web demo.

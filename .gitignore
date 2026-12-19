@@ -1,0 +1,10 @@
+# Use when for ignore files in your Git repository.
+# This file specifies intentionally untracked files that Git should ignore. 
+# Files already tracked by Git are not affected.
+__pycache__/
+*.pyc
+data/
+runs/
+outputs/
+.ipynb_checkpoints/
+checkpoints/*.pt

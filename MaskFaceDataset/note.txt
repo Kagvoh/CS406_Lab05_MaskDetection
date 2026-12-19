@@ -1,0 +1,6 @@
+Tải dataset MaskFaceDataset từ courses môn học hoặc từ google drive của tôi  
+về bỏ vào thư mục này theo cấu trúc:
+
+MaskFaceDataset/
+├── annotations/   # 853 file nhãn Pascal VOC (.xml)
+└── images/        # 853 ảnh gốc (.png)
